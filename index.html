@@ -8,7 +8,7 @@
 <meta content="Гадание онлайн на любовь: {{NAME}} даёт точный прогноз, план действий и сопровождение до результата." name="description"/>
 <meta content="Гадание онлайн | Ответ в день обращения" property="og:title"/>
 <meta content="{{NAME}} помогает в острой ситуации: диагностика, план действий и поддержка до результата." property="og:description"/>
-<meta content="https://raw.githubusercontent.com/antomimpuls/tarolog-privorot.online/main/Screenshot_23.png" property="og:image"/>
+<meta content="https://tarolog-privorot.online/photo-24c1b54e078d42ff9a0301a55f3e4903.jpg" property="og:image"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script>
 const SITE_SETTINGS = {
@@ -24,7 +24,7 @@ const SITE_SETTINGS = {
   'telegramEnabled': 1,
   'telegramNickname': 'Angelinagadanie',
   'yandexMetrikaId': '112362898',
-  'psychicImageURL': 'https://raw.githubusercontent.com/antomimpuls/tarolog-privorot.online/main/Screenshot_23.png',
+  'psychicImageURL': 'https://tarolog-privorot.online/photo-24c1b54e078d42ff9a0301a55f3e4903.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
   'responseTime': '5 минут',
   'metrikaMessengerVisible': false
@@ -563,6 +563,11 @@ p{color:var(--text-muted)}
 @keyframes moonFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-8px) scale(1.02)}}
 /* THEME_OVERRIDES_END moon-site */
 </style>
+
+<style id="studio-photo-fit">
+.studio-photo-backdrop{position:absolute;inset:7px;border-radius:50%;overflow:hidden;z-index:1;background:center/cover no-repeat url("https://tarolog-privorot.online/photo-24c1b54e078d42ff9a0301a55f3e4903.jpg");filter:blur(8px);opacity:.85;pointer-events:none}
+.hero-img #psychicImage{box-sizing:border-box!important;object-fit:contain!important;object-position:center!important;padding:12%!important;background:transparent!important}
+</style>
 </head>
 <body>
 <div class="sticky-messengers" id="stickyMessengers">
@@ -589,7 +594,7 @@ p{color:var(--text-muted)}
 </div>
 <div>
 <div class="hero-img">
-<img alt="Гадалка" id="psychicImage" src="https://raw.githubusercontent.com/antomimpuls/gadalka-ministr.ru/main/VTF8Z36HIcK_RaUBi9dugVJHIYK-zeXdIOrO2G65QodR1e1A6X6ixziF7KGYuxG_nbLckbModsi0qo9DFraD1l8U.jpg"/>
+<span class="studio-photo-backdrop" aria-hidden="true"></span><img alt="Гадалка" id="psychicImage" src="https://tarolog-privorot.online/photo-24c1b54e078d42ff9a0301a55f3e4903.jpg"/>
 <div class="magic-ring"></div>
 <div class="magic-ring"></div>
 <div class="magic-ring"></div>
